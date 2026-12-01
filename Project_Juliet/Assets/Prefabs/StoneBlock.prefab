@@ -45,7 +45,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::StoneBlock
   spellName: Stone Block
-  icon: {fileID: 0}
+  icon: {fileID: 21300000, guid: d6264d67322c86b4288ffb09df9fe269, type: 3}
   cooldown: 4
   rockPrefab: {fileID: 4681497017246909810, guid: e18addaea02ada34a97a30aa670a4d34, type: 3}
   size: {x: 12, y: 12, z: 7.74}
