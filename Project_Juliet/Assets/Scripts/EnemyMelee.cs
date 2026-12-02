@@ -1,4 +1,5 @@
 using System.Collections;
+using System.Collections.Generic;
 using UnityEngine;
 
 public class EnemyMelee : MonoBehaviour
@@ -37,6 +38,8 @@ public class EnemyMelee : MonoBehaviour
 
     private bool Stunned => status != null && status.IsStunned;
     private float SpeedMulti => status != null ? status.SpeedMulti : 1f;
+
+    private readonly List<(GameObject ghost, Material mat)> activeAfterimages = new();
 
     void Start()
     {
@@ -151,10 +154,9 @@ public class EnemyMelee : MonoBehaviour
         float distanceToPlayer = Vector3.Distance(transform.position, playerTarget.position);
         if (distanceToPlayer <= attackRadius)
         {
-            // Prevent hitting multiple times in a single lunge if desired
+            // Prevent hitting multiple times in a single lunge
             if (currentState == State.Lunging && hasDealtLungeDamage) return;
 
-            // TODO: Replace 'PlayerHealth' and 'TakeDamage' with your actual player health script/method
             if (playerTarget.TryGetComponent<PlayerHealth>(out var playerHealth))
             {
                 playerHealth.TakeDamage(attackDamage);
@@ -181,30 +183,41 @@ public class EnemyMelee : MonoBehaviour
             ghostFilter.sharedMesh = mf.sharedMesh;
 
             MeshRenderer ghostRenderer = ghost.AddComponent<MeshRenderer>();
-            // Uses Standard/URP unlit or standard shader with transparency
             Material ghostMat = new Material(Shader.Find("Universal Render Pipeline/Lit") ?? Shader.Find("Standard"));
             ghostMat.color = afterimageColor;
             ghostRenderer.material = ghostMat;
 
-            StartCoroutine(FadeAndDestroyAfterimage(ghost, ghostMat));
+            var entry = (ghost, ghostMat);
+            activeAfterimages.Add(entry);
+
+            StartCoroutine(FadeAndDestroyAfterimage(entry));
         }
     }
 
-    private IEnumerator FadeAndDestroyAfterimage(GameObject ghost, Material mat)
+    private IEnumerator FadeAndDestroyAfterimage((GameObject ghost, Material mat) entry)
     {
         float elapsed = 0f;
-        Color startColor = mat.color;
+        Color startColor = entry.mat.color;
 
         while (elapsed < afterimageLifetime)
         {
             elapsed += Time.deltaTime;
             float alpha = Mathf.Lerp(startColor.a, 0f, elapsed / afterimageLifetime);
-            mat.color = new Color(startColor.r, startColor.g, startColor.b, alpha);
+            entry.mat.color = new Color(startColor.r, startColor.g, startColor.b, alpha);
             yield return null;
         }
 
-        Destroy(mat);
-        Destroy(ghost);
+        Destroy(entry.mat);
+        Destroy(entry.ghost);
+    }
+    private void OnDestroy()
+    {
+        foreach (var entry in activeAfterimages)
+        {
+            if (entry.mat != null) Destroy(entry.mat);
+            if (entry.ghost != null) Destroy(entry.ghost);
+        }
+        activeAfterimages.Clear();
     }
 
     private void FindPlayer()
