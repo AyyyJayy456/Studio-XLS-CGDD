@@ -13,7 +13,7 @@ public class PauseMenu : MonoBehaviour
 
     public void Update()
     {
-        if (Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame)
+        if (Keyboard.current != null && Keyboard.current.pKey.wasPressedThisFrame)
         {
             if (pauseMenuUI.activeInHierarchy)
             {
