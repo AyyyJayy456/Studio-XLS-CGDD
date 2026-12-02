@@ -2378,7 +2378,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2718208849097438537, guid: 6cac3173c67123344bd3a6e72d864763, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -31.02
+      value: -23.77
       objectReference: {fileID: 0}
     - target: {fileID: 2718208849097438537, guid: 6cac3173c67123344bd3a6e72d864763, type: 3}
       propertyPath: m_LocalPosition.y
@@ -2386,7 +2386,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2718208849097438537, guid: 6cac3173c67123344bd3a6e72d864763, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 42.33
+      value: 41.48
       objectReference: {fileID: 0}
     - target: {fileID: 2718208849097438537, guid: 6cac3173c67123344bd3a6e72d864763, type: 3}
       propertyPath: m_LocalRotation.w
@@ -2426,10 +2426,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
-    m_AddedGameObjects:
-    - targetCorrespondingSourceObject: {fileID: 2718208849097438537, guid: 6cac3173c67123344bd3a6e72d864763, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 1599266411}
+    m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 6cac3173c67123344bd3a6e72d864763, type: 3}
 --- !u!4 &187919663 stripped
@@ -3973,7 +3970,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 2718208849097438537, guid: 6cac3173c67123344bd3a6e72d864763, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 5.49
+      value: 10.63
       objectReference: {fileID: 0}
     - target: {fileID: 2718208849097438537, guid: 6cac3173c67123344bd3a6e72d864763, type: 3}
       propertyPath: m_LocalPosition.y
@@ -3981,7 +3978,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2718208849097438537, guid: 6cac3173c67123344bd3a6e72d864763, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 6.93
+      value: 2.05
       objectReference: {fileID: 0}
     - target: {fileID: 2718208849097438537, guid: 6cac3173c67123344bd3a6e72d864763, type: 3}
       propertyPath: m_LocalRotation.w
@@ -8953,11 +8950,6 @@ BoxCollider:
   serializedVersion: 3
   m_Size: {x: 0.010000001, y: 0.009999999, z: 0.0148583865}
   m_Center: {x: 6.939671e-10, y: 0, z: 0.002429194}
---- !u!4 &513754083 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 2718208849097438537, guid: 6cac3173c67123344bd3a6e72d864763, type: 3}
-  m_PrefabInstance: {fileID: 181683258}
-  m_PrefabAsset: {fileID: 0}
 --- !u!4 &515845300 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: bad7752b636b5a7458825bd7fffef8ff, type: 3}
@@ -19502,19 +19494,19 @@ PrefabInstance:
   serializedVersion: 2
   m_Modification:
     serializedVersion: 3
-    m_TransformParent: {fileID: 513754083}
+    m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 2718208849097438537, guid: 6cac3173c67123344bd3a6e72d864763, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 36.55
+      value: 6.7599983
       objectReference: {fileID: 0}
     - target: {fileID: 2718208849097438537, guid: 6cac3173c67123344bd3a6e72d864763, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0
+      value: 0.973
       objectReference: {fileID: 0}
     - target: {fileID: 2718208849097438537, guid: 6cac3173c67123344bd3a6e72d864763, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -37.340004
+      value: 2.4399986
       objectReference: {fileID: 0}
     - target: {fileID: 2718208849097438537, guid: 6cac3173c67123344bd3a6e72d864763, type: 3}
       propertyPath: m_LocalRotation.w
@@ -28406,11 +28398,6 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 1909964901}
   m_SourcePrefab: {fileID: 100100000, guid: 202fbcec7faca644db45ede5445ce82d, type: 3}
---- !u!4 &1599266411 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 2718208849097438537, guid: 6cac3173c67123344bd3a6e72d864763, type: 3}
-  m_PrefabInstance: {fileID: 1165288516}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1604125102 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 3359c634ff3e96a47a713038d20d995e, type: 3}
@@ -41698,6 +41685,7 @@ SceneRoots:
   - {fileID: 296277479}
   - {fileID: 181683258}
   - {fileID: 1581779862}
+  - {fileID: 1165288516}
   - {fileID: 2043702328}
   - {fileID: 655959325}
   - {fileID: 1212827088}
