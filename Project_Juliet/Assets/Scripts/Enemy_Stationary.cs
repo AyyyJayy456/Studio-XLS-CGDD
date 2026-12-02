@@ -1,6 +1,5 @@
 using UnityEngine;
 
-[RequireComponent(typeof(Rigidbody))]
 public class Enemy_Stationary : MonoBehaviour
 {
     [SerializeField] private float rotationSpeed = 15f;

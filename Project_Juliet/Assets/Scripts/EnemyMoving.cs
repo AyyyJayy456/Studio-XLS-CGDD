@@ -1,6 +1,5 @@
 using UnityEngine;
 
-[RequireComponent(typeof(Rigidbody))]
 public class EnemyMoving : MonoBehaviour
 {
     [Header("Orbit Movement")]     
