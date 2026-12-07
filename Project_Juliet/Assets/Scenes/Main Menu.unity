@@ -1191,6 +1191,7 @@ GameObject:
   - component: {fileID: 421499210}
   - component: {fileID: 421499211}
   - component: {fileID: 421499212}
+  - component: {fileID: 421499213}
   m_Layer: 0
   m_Name: MenuControls
   m_TagString: Untagged
@@ -1244,6 +1245,22 @@ MonoBehaviour:
   shadowDropdown: {fileID: 1776365148}
   aaToggle: {fileID: 519121837}
   vsyncToggle: {fileID: 1302168275}
+--- !u!114 &421499213
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 421499209}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59e35d0b23316fe478a7a8f303fdbb15, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AudioSettingsManager
+  audioMixer: {fileID: 0}
+  masterSlider: {fileID: 1320699985}
+  musicSlider: {fileID: 1586933787}
+  sfxSlider: {fileID: 2037867123}
 --- !u!1 &443097323
 GameObject:
   m_ObjectHideFlags: 0
@@ -5854,6 +5871,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5afab6a5a10d1403c99a094b1612a8de, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MenuAudioManager
+  masterVolumeSlider: {fileID: 1320699985}
+  musicVolumeSlider: {fileID: 1586933787}
+  sfxVolumeSlider: {fileID: 2037867123}
+  masterVolume: 1
   backgroundMusic: {fileID: 8300000, guid: fc7476b0a644e0b43beb81ea4b985485, type: 3}
   musicVolume: 1
   hoverSound: {fileID: 8300000, guid: 795c4ea2ea1ffc54982c652644a64520, type: 3}
