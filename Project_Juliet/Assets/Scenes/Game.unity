@@ -3446,6 +3446,17 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 1361194851}
   m_SourcePrefab: {fileID: 100100000, guid: bad7752b636b5a7458825bd7fffef8ff, type: 3}
+--- !u!114 &279125918 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 3187022770826626778, guid: 70759598d4cc2fd42a64de27a385beef, type: 3}
+  m_PrefabInstance: {fileID: 1197561894}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!1001 &282021562
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -9466,6 +9477,54 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 512616823}
   m_SourcePrefab: {fileID: 100100000, guid: 202fbcec7faca644db45ede5445ce82d, type: 3}
+--- !u!1 &527391545
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 527391547}
+  - component: {fileID: 527391546}
+  m_Layer: 0
+  m_Name: AudioManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &527391546
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 527391545}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 59e35d0b23316fe478a7a8f303fdbb15, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::AudioSettingsManager
+  audioMixer: {fileID: 24100000, guid: e2ee1673b6c68204887bab8a4e9ac865, type: 2}
+  masterSlider: {fileID: 1691494783}
+  musicSlider: {fileID: 279125918}
+  sfxSlider: {fileID: 951071139}
+--- !u!4 &527391547
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 527391545}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 5.02241, y: 0.0739, z: 10.91726}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &532001142 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 202fbcec7faca644db45ede5445ce82d, type: 3}
@@ -15762,6 +15821,17 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &951071139 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 4726437705410068330, guid: 70759598d4cc2fd42a64de27a385beef, type: 3}
+  m_PrefabInstance: {fileID: 1197561894}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!1001 &957459761
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -21311,6 +21381,10 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 1715045468}
+    - target: {fileID: 985960738509818557, guid: 70759598d4cc2fd42a64de27a385beef, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 1164194153288829433, guid: 70759598d4cc2fd42a64de27a385beef, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
@@ -21407,6 +21481,10 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 1715045468}
+    - target: {fileID: 2025689666534068784, guid: 70759598d4cc2fd42a64de27a385beef, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 2616205602929583660, guid: 70759598d4cc2fd42a64de27a385beef, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
@@ -21427,6 +21505,14 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 1715045468}
+    - target: {fileID: 5448369338169742582, guid: 70759598d4cc2fd42a64de27a385beef, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5613935717969801096, guid: 70759598d4cc2fd42a64de27a385beef, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7226815520774136862, guid: 70759598d4cc2fd42a64de27a385beef, type: 3}
       propertyPath: m_AnchorMax.x
       value: 0
@@ -21435,9 +21521,17 @@ PrefabInstance:
       propertyPath: m_AnchorMax.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7276235685108109508, guid: 70759598d4cc2fd42a64de27a385beef, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 7409148216560697292, guid: 70759598d4cc2fd42a64de27a385beef, type: 3}
       propertyPath: m_Name
       value: Canvas (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7966165124835897923, guid: 70759598d4cc2fd42a64de27a385beef, type: 3}
+      propertyPath: m_AnchorMax.y
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8566360552867291986, guid: 70759598d4cc2fd42a64de27a385beef, type: 3}
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
@@ -21451,6 +21545,10 @@ PrefabInstance:
       propertyPath: m_OnClick.m_PersistentCalls.m_Calls.Array.data[0].m_Target
       value: 
       objectReference: {fileID: 1715045468}
+    - target: {fileID: 9212311006002474066, guid: 70759598d4cc2fd42a64de27a385beef, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -31177,6 +31275,17 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1685978517}
   m_Mesh: {fileID: 5525208348067303399, guid: dbd040e99d642b249a142faa94e17f91, type: 3}
+--- !u!114 &1691494783 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5248712413787051778, guid: 70759598d4cc2fd42a64de27a385beef, type: 3}
+  m_PrefabInstance: {fileID: 1197561894}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 67db9e8f0e2ae9c40bc1e2b64352a6b4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Slider
 --- !u!1 &1695280023 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 919132149155446097, guid: 96d7eee8fed71a140b9237a9e37262d5, type: 3}
@@ -42818,3 +42927,4 @@ SceneRoots:
   - {fileID: 2043702328}
   - {fileID: 655959325}
   - {fileID: 1212827088}
+  - {fileID: 527391547}
