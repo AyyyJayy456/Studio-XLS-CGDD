@@ -12,6 +12,8 @@ public class EnemyMelee : MonoBehaviour
     [SerializeField] private float rotationSpeed = 15f;
     [SerializeField] private float pauseAfterLunge = 1.5f;
 
+    [SerializeField] private LayerMask obstacleMask = ~0;
+
     [Header("Combat")]
     [SerializeField] private float attackRadius = 1.5f;
     [SerializeField] private float attackDamage = 15f;
@@ -99,6 +101,7 @@ public class EnemyMelee : MonoBehaviour
     {
         lungeTargetPos = playerTarget.position;
         lungeTargetPos.y = transform.position.y;
+        lungeTargetPos = BlockLunge(lungeTargetPos);
 
         hasDealtLungeDamage = false;
         currentState = State.Lunging;
@@ -122,6 +125,34 @@ public class EnemyMelee : MonoBehaviour
             stateTimer = pauseAfterLunge;
             currentState = State.Cooldown;
         }
+    }
+
+    private Vector3 BlockLunge(Vector3 target)
+    {
+        Vector3 travel = target - transform.position;
+        float distance = travel.magnitude;
+        if (distance < 0.01f) return target;
+        Vector3 dir = travel / distance;
+
+        Vector3 origin = transform.position;
+        float radius = 0.4f;
+        if (TryGetComponent<Collider>(out var body))
+        {
+            origin = body.bounds.center;
+            radius = Mathf.Min(body.bounds.extents.x, body.bounds.extents.z) * 0.9f;
+        }
+
+        RaycastHit[] hits = Physics.SphereCastAll(origin, radius, dir, distance, obstacleMask, QueryTriggerInteraction.Ignore);
+        float closest = distance;
+        foreach (var hit in hits)
+        {
+            if (hit.collider.transform.IsChildOf(transform)) continue;     
+            if (hit.distance <= 0f) continue;                              
+            if (hit.collider.GetComponentInParent<Player>() != null) continue; 
+            closest = Mathf.Min(closest, hit.distance);
+        }
+
+        return transform.position + dir * Mathf.Max(0f, closest - 0.05f);
     }
 
     private void HandleCooldown()

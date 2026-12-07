@@ -54,6 +54,14 @@ public class Player : MonoBehaviour
 
     private void FixedUpdate()
     {
+        if (Spells.inPauseMenu)
+        {
+            moveVelocity = Vector3.zero;
+            rb.linearVelocity = new Vector3(0f, rb.linearVelocity.y, 0f);
+            UpdateAnim();
+            return;
+        }
+
         MovePlayer();
         RotatePlayer();
         UpdateAnim();

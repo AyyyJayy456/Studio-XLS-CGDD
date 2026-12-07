@@ -47,7 +47,7 @@ public class EInteract : MonoBehaviour
             Destroy(eButton);
             Destroy(gameObject);
 
-            health.SetHealth(10);
+            health.SetHealth(30);
         }
         else if (item.name.Equals("ClinicNote"))
 
@@ -68,14 +68,9 @@ public class EInteract : MonoBehaviour
         }
         else if (item.name.Equals("PadlockPanel"))
         {
-            if (item.activeSelf)
-            {
-                item.SetActive(false);
-            }
-            else
-            {
-                item.SetActive(true);
-            }
+            bool open = !item.activeSelf;
+            item.SetActive(open);
+            Spells.inPauseMenu = open;
         }
         else
         {

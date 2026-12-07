@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 2458475714460833625}
   - component: {fileID: 7709787769211844924}
   - component: {fileID: 8199805748435000184}
-  m_Layer: 7
+  m_Layer: 0
   m_Name: GameObject
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -102,9 +102,9 @@ GameObject:
   - component: {fileID: -5005935946169890480}
   - component: {fileID: -6208190513100300957}
   - component: {fileID: 1307048770575290070}
-  m_Layer: 7
+  m_Layer: 0
   m_Name: Rocks 1
-  m_TagString: Projectile
+  m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
