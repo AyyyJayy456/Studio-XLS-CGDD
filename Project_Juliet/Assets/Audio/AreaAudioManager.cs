@@ -1,6 +1,7 @@
 
 using UnityEngine;
 using System.Collections;
+using UnityEngine.Audio;
 
 [RequireComponent(typeof(AudioSource))]
 public class AreaAudioManager : MonoBehaviour
@@ -29,6 +30,8 @@ public class AreaAudioManager : MonoBehaviour
 
     [Header("Transition Settings")]
     [SerializeField] private float fadeDuration = 1.5f;
+    [SerializeField] private AudioMixerGroup musicGroup;
+    [SerializeField] private AudioMixerGroup ambienceGroup;
 
     private AudioSource backgroundSource;
     private AudioSource areaSource;
@@ -51,6 +54,9 @@ public class AreaAudioManager : MonoBehaviour
         areaSource.loop = true;
         areaSource.spatialBlend = 0f;
         areaSource.volume = 0f;
+
+        backgroundSource.outputAudioMixerGroup = musicGroup;
+        areaSource.outputAudioMixerGroup = ambienceGroup;
     }
 
     private void Start()
