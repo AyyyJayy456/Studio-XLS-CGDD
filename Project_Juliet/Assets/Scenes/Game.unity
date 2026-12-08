@@ -9549,8 +9549,8 @@ MonoBehaviour:
   caveMusic: {fileID: 8300000, guid: c080a43439910fd4187301b9c4a240d1, type: 3}
   caveVolume: 0.483
   fadeDuration: 1.5
-  musicGroup: {fileID: 0}
-  ambienceGroup: {fileID: 0}
+  musicGroup: {fileID: -1824992723320473572, guid: e2ee1673b6c68204887bab8a4e9ac865, type: 2}
+  ambienceGroup: {fileID: 7981941230542488875, guid: e2ee1673b6c68204887bab8a4e9ac865, type: 2}
 --- !u!82 &527391549
 AudioSource:
   m_ObjectHideFlags: 0
