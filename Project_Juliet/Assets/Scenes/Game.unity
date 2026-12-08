@@ -9541,7 +9541,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9ea2d4ce40d6a40f6a8f41136051292b, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::AreaAudioManager
-  backgroundMusic: {fileID: 8300000, guid: a08f631d53b0ce44c863dec5ea56280f, type: 3}
+  backgroundMusic: {fileID: 8300000, guid: 3290fc6d2fbf1b44f9f53960513b2e34, type: 3}
   backgroundVolume: 0.143
   caveMusicReduction: 0.015
   gardenMusic: {fileID: 8300000, guid: bec1cfb465efc7a41bd5ccbac5b6f2a2, type: 3}
@@ -25228,73 +25228,6 @@ MonoBehaviour:
   eButton: {fileID: 2143773247}
   item: {fileID: 1090570452}
   health: {fileID: 1072194569}
---- !u!1 &1372129284
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 1372129287}
-  - component: {fileID: 1372129286}
-  - component: {fileID: 1372129285}
-  m_Layer: 0
-  m_Name: CaveAudioTrigger
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!114 &1372129285
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1372129284}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 11b3ef509be39604091d9e511bb76a68, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::AudioZone
-  audioManager: {fileID: 527391548}
---- !u!65 &1372129286
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1372129284}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 97.33435, y: 1, z: 108.30842}
-  m_Center: {x: -4.2407227, y: 0, z: 57.66206}
---- !u!4 &1372129287
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1372129284}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 5.02241, y: 0.0739, z: 10.91726}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 0}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1381208302
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -43496,4 +43429,3 @@ SceneRoots:
   - {fileID: 527391547}
   - {fileID: 1002167813}
   - {fileID: 1582302155}
-  - {fileID: 1372129287}
